@@ -1,0 +1,8 @@
+zeroconf==0.131.0
+pystray==0.19.5
+Pillow==10.4.0
+pygame==2.5.2
+av==12.3.0
+cryptography==42.0.8
+sounddevice==0.4.7
+numpy==1.26.4

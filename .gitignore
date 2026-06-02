@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.pyo
+dist/
+build/
+*.spec
+.venv/
+venv/
+*.egg-info/
+
+# AirPlay RSA private key — never commit this
+airplay_private.pem
+
+# PyInstaller
+*.manifest
